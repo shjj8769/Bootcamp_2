@@ -43,7 +43,7 @@ class _MulPageState extends State<MulPage> {
                   textAlign: TextAlign.end,
                   decoration: InputDecoration(
                     labelText: "숫자를입력하세요",
-                    border: OutlineInputBorder()
+                    border: OutlineInputBorder(),
                   ),
                   keyboardType: TextInputType.number,
                 ),
@@ -58,47 +58,47 @@ class _MulPageState extends State<MulPage> {
                   textAlign: TextAlign.end,
                   decoration: InputDecoration(
                     labelText: "숫자를입력하세요",
-                    border: OutlineInputBorder()
+                    border: OutlineInputBorder(),
                   ),
                   keyboardType: TextInputType.number,
                 ),
               ),
             ),
             ElevatedButton(
-              onPressed:() => mulNum(),
+              onPressed: () => mulNum(),
               style: ElevatedButton.styleFrom(
                 backgroundColor: Colors.blue,
                 foregroundColor: Colors.white,
                 shape: RoundedRectangleBorder(
-                  borderRadius: BorderRadiusGeometry.circular(5)
-                )
+                  borderRadius: BorderRadiusGeometry.circular(5),
+                ),
               ),
-              child: Text("OK")
-              ),
-              Padding(
-                padding: const EdgeInsets.all(40.0),
-                child: SizedBox(
-                  width: 300,
-                  child: TextField(
-                    controller: result,
-                    readOnly: true,
-                    textAlign: TextAlign.end,
-                    decoration: InputDecoration(
-                      labelText: "곱셈결과",
-                      border: UnderlineInputBorder()
-                    ),
+              child: Text("OK"),
+            ),
+            Padding(
+              padding: const EdgeInsets.all(40.0),
+              child: SizedBox(
+                width: 300,
+                child: TextField(
+                  controller: result,
+                  readOnly: true,
+                  textAlign: TextAlign.end,
+                  decoration: InputDecoration(
+                    labelText: "곱셈결과",
+                    border: UnderlineInputBorder(),
                   ),
                 ),
-              )
+              ),
+            ),
           ],
         ),
       ),
     );
   } // Build
-  
+
   //---Function---
 
-  void mulNum(){
+  void mulNum() {
     int num1 = int.parse(num1Controller.text.trim());
     int num2 = int.parse(num2Controller.text.trim());
     int sum = num1 * num2;
